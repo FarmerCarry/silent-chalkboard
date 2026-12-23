@@ -161,7 +161,7 @@ More ideas: [22 topics](references/ideas.md), each already cut down to a title, 
 | **Machine** | Everything is already there | Linux with `g++`, an Intel or AMD processor, 1.5 GB of free disk |
 
 - **Money:** no video credits, no keys, no extra account. It only uses your normal Claude usage.
-- **Time:** 15 to 30 minutes from your sentence to the finished clip. Four or five of them are filming, on four processor cores. A film on four boards takes longer.
+- **Time:** 15 to 30 minutes from your sentence to the finished clip. Four or five of them are filming, on four processor cores. Allow up to an hour for a film on four boards.
 - **Downloads:** once per machine it fetches NumPy, SciPy and Pillow by itself, and FFmpeg if you have none. That takes less than a minute.
 - **Windows:** the code for it is in here, but it has only ever run in an imitation of Windows, never on a real PC.
 - **Mac:** it doesn't run there. Use a cloud session.
