@@ -66,7 +66,7 @@ Install the skill from https://github.com/FarmerCarry/silent-chalkboard
 Then make a silent chalkboard clip: why does popcorn pop?
 ```
 
-That's all. The skill stays for as long as that session lives.
+That's all. Claude copies the skill into `~/.claude/skills/silent-chalkboard` and gets going. It stays for as long as that session lives.
 
 ### Keep it in your Claude account
 
