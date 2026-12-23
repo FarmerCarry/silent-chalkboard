@@ -1,0 +1,19 @@
+view 640 0 -8
+board 240 130
+panels 4 508 138
+column -384 empty
+column -128
+column 128
+column 384 empty
+plate 700 0 -9
+light .69066 .34533 .63541
+penumbra .02
+sun 1.0 1.0 1.0
+amb 1.6 1.6 1.6
+base .0150 .0155 .0165
+dust .78 .77 .74
+exposure 1.0
+ghosts .32
+leaf 0
+red .74 .10 .085
+orange .86 .20 .035

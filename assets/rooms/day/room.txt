@@ -1,0 +1,18 @@
+# A sunny classroom, late afternoon. Lengths in cm; (0, 0) is the middle of the board
+view 294 0 7              # the widest view: its width and its middle
+plate 330 0 6.5           # what the picture of the room shows
+light -0.74198 0.31163 0.59359 # towards the sun
+penumbra 0.0125
+sun 0.77 0.80 0.96        # how strong each light is, in red, green and blue
+amb 1.54 1.50 1.24
+fill 0.38 0.355 0.235     # a soft light on the board alone, so that chalk can be read in every corner
+base 0.0258 0.0320 0.0208 # the colour of the empty board
+chalk 0.98                # how much the chalk stands out where no direct light falls
+stick 1.10                # the same for the stick in the hand
+dust 0.78 0.77 0.68
+exposure 0.95
+ghosts 0.34               # how much is left of earlier chalk
+leaf 0.55                 # shadows of leaves in the window
+air 1.0                   # light in the dusty air
+clock 16 92.7 15          # the second hand: its middle and its length
+sounds clock birds

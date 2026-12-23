@@ -1,0 +1,18 @@
+# An observatory at night: moonlight on the board, an oil lamp on the desk. Lengths in cm; (0, 0) is the middle of the board
+view 350 42 2             # the widest view: its width and its middle
+plate 376 44 2            # what the picture of the room shows
+light 0.66026 0.5002 0.56022       # towards the Moon
+penumbra 0.0125
+sun 2.60 2.15 1.70        # how strong each light is, in red, green and blue
+amb 1.25 1.25 1.30
+lamp 1.0 1.0 1.0
+fill 0.46 0.47 0.50       # a soft light on the board alone, so that chalk can be read in every corner
+base 0.0165 0.0225 0.0320 # the colour of the empty board
+chalk 1.05                # how much the chalk stands out where no direct light falls
+stick 1.55                # the same for the stick in the hand
+dust 0.74 0.76 0.78
+exposure 1.10
+ghosts 0.30               # how much is left of earlier chalk
+air 1.0                   # light in the dusty air
+flicker 0.06              # the flame of the lamp
+sounds clock night
