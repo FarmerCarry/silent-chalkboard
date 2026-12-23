@@ -1,6 +1,7 @@
 ---
 name: silent-chalkboard
 description: Turns any topic into a silent chalkboard explainer video (1080p, 60 pictures a second) - a clip of about 20 seconds, or for a big topic a longer film on four boards that slide. An extreme close-up of chalk writing the title, a chalk drawing that really moves, one short sentence, and the sound of chalk, with no voice and no music. Code draws every stroke in a 3D room (a sunny classroom, a night observatory, a lecture hall), so it needs no AI video model, no account and no credits, and the spelling is always right. Use this skill whenever someone asks for a chalkboard or blackboard video, a chalk ASMR clip, a silent or wordless explainer, a lecture without words, or a short clip for social media that explains an idea with chalk, even if they only say something like "chalkboard gravity" or "do black holes in chalk". Not for lessons with a narrator.
+license: PolyForm Perimeter 1.0.0, full terms in LICENSE.md
 ---
 
 # Silent Chalkboard
@@ -13,7 +14,7 @@ One topic in, one short film out: chalk writes the title so close that the grain
 
 1. **Set up, once per machine** (under a minute, free):
    `python3 <this folder>/scripts/studio.py setup`
-   It runs on Linux and on Windows with an Intel or AMD processor. A Claude Code cloud session has everything it needs; a Linux computer needs `g++`; on Windows (write `python` instead of `python3`) setup fetches a small compiler by itself, 77 MB. If setup says that the machine does not fit, tell the person to open a cloud session at claude.ai/code.
+   It runs on Linux with an Intel or AMD processor. A Claude Code cloud session has everything it needs; a Linux computer needs `g++`. The code for Windows has only been tried in an imitation of Windows so far: say that to the person before you start there, write `python` instead of `python3`, and let setup fetch a small compiler by itself (77 MB). If setup says that the machine does not fit, or a step fails on Windows, tell the person to open a cloud session at claude.ai/code.
 2. **Plan it in four lines** before you write code: the title (one to three words, or a short question), what moves and which cause that shows, the sentence, the room. Make sure that the science is right. If you are not certain, look it up first: a silent film cannot explain a mistake away.
 3. **Write the clip file**, one small Python file in the person's own folder, never inside this skill. Start from the example below. `examples/moon.py` is the richer one, `examples/star.py` the long one on four boards.
 4. **Check it**: `python3 <this folder>/scripts/studio.py check my_clip.py`
@@ -104,4 +105,4 @@ Colours: white, yellow, red, blue, green, orange, pink, violet. Give one meaning
 - **Film stopped halfway**: run the same command again.
 - **No space left**: a clip's `work` folder can go once the film is finished.
 
-Made by kafalsh (x.com/kafalsh).
+Made by kafalsh (x.com/kafalsh). Licence: PolyForm Perimeter 1.0.0, see `LICENSE.md`.

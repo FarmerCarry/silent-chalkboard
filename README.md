@@ -190,4 +190,10 @@ More ideas: [22 topics](references/ideas.md), each already cut down to a title, 
 
 **Tools it leans on:** [NumPy](https://pypi.org/project/numpy/), [SciPy](https://pypi.org/project/scipy/), [Pillow](https://pypi.org/project/pillow/) and FFmpeg (through [imageio-ffmpeg](https://pypi.org/project/imageio-ffmpeg/) where it's missing).
 
+## Licence
+
+[PolyForm Perimeter 1.0.0](LICENSE.md). Use the skill for anything you like, videos that earn you money included, and change it as you wish. The one thing you may not do is offer others a product that competes with it, paid or free.
+
+That's the short version. The [full text](LICENSE.md) is the one that counts. The Poly Haven surfaces and stars stay CC0.
+
 Made by **kafalsh** · [x.com/kafalsh](https://x.com/kafalsh)
